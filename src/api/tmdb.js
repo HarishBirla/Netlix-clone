@@ -59,5 +59,6 @@ export const GENRES = {
   ANIMATION: 16,
   SCIFI: 878,
 };
+console.log(img.poster("/test.jpg"));
 
 export default tmdb;
